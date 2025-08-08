@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>रक्षा बंधन की विशेष शुभकामनाएँ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --rakhi-pink: #E91E63;
+            --rakhi-saffron: #FF9933;
+            --text-dark: #333;
+            --text-light: #fff;
+        }
+
+        body {
+            font-family: 'Hind', sans-serif;
+            margin: 0;
+            padding: 20px 0;
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            overflow-x: hidden;
+            color: var(--text-dark);
+        }
+
+        @keyframes gradientBG { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+        
+        /* Ad Placeholder Style */
+        .ad-placeholder-style {
+            width: 100%;
+            min-height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px dashed rgba(0,0,0,0.2);
+            border-radius: 10px;
+            color: #555;
+            font-size: 0.9em;
+        }
+        
+        .main-content-container { max-width: 95%; margin: 20px auto; background: rgba(255, 255, 255, 0.45); backdrop-filter: blur(15px); -webkit-backdrop-filter: blur(15px); padding: 20px; border-radius: 25px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2); text-align: center; border: 1.5px solid rgba(255, 255, 255, 0.7); animation: fadeInContainer 1s ease-in-out; }
+        @keyframes fadeInContainer { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+        .rakhi-image-container { margin: 20px auto; animation: floating 4s ease-in-out infinite; width: fit-content; }
+        .rakhi-image { max-width: 100%; height: auto; border-radius: 20px; cursor: pointer; transition: transform 0.3s ease, box-shadow 0.3s ease; box-shadow: 0 0 15px var(--rakhi-pink), 0 0 25px var(--rakhi-saffron); }
+        .rakhi-image:hover { transform: scale(1.05); }
+        
+        @keyframes floating { 0% { transform: translateY(0px); } 50% { transform: translateY(-10px); } 100% { transform: translateY(0px); } }
+
+        .animated-text-gradient { background: linear-gradient(90deg, #d53369, #daae51, #d53369); background-size: 200% 200%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: textAnimate 5s ease-in-out infinite; }
+        @keyframes textAnimate { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+
+        #greeting { font-weight: 700; font-size: 2.2em; margin-bottom: 10px; line-height: 1.3; }
+        .shayari { font-size: 1.25em; font-style: italic; font-weight: 600; margin: 15px 0; padding: 0 10px; line-height: 1.6; color: var(--rakhi-pink); }
+        
+        #nameInput { padding: 12px; width: 95%; box-sizing: border-box; border: 2px solid var(--rakhi-pink); border-radius: 30px; font-size: 1em; text-align: center; margin-bottom: 20px; background: rgba(255, 255, 255, 0.8); }
+        #generateBtn { padding: 14px 35px; background: linear-gradient(45deg, var(--rakhi-pink), var(--rakhi-saffron)); color: white; border: none; border-radius: 30px; cursor: pointer; font-size: 1.2em; font-weight: 700; font-family: 'Hind', sans-serif; transition: transform 0.2s, box-shadow 0.2s; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); }
+        #generateBtn:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25); }
+        
+        .share-container { margin-top: 25px; padding-top: 20px; border-top: 1px dashed var(--rakhi-pink); }
+        .share-buttons { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; }
+        .share-btn { padding: 10px 20px; color: var(--text-light); text-decoration: none; border: none; border-radius: 25px; cursor: pointer; font-size: 1em; font-weight: 600; display: flex; align-items: center; gap: 8px; transition: transform 0.2s ease, box-shadow 0.3s ease; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+        .share-btn:hover { transform: scale(1.1) translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
+        
+        .whatsapp { background: #25D366; } .facebook { background: #1877F2; } .twitter { background: #1DA1F2; } .telegram { background: #229ED9; } .instagram { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #bc1888); } .copy-link { background: #6c757d; }
+        
+        #musicToggleBtn { position: fixed; bottom: 15px; right: 15px; width: 50px; height: 50px; background-color: var(--rakhi-pink); color: white; border: none; border-radius: 50%; font-size: 1.5em; cursor: pointer; z-index: 1000; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+        
+        /* Custom Modal & Overlay Styles */
+        #tap-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); z-index: 3000; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.5em; text-align: center; cursor: pointer; animation: fadeIn 0.5s; backdrop-filter: blur(5px); }
+        #custom-modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 2000; display: none; align-items: center; justify-content: center; animation: fadeIn 0.3s; }
+        #custom-modal .modal-content { background: white; padding: 25px; border-radius: 15px; text-align: center; max-width: 90%; width: 320px; box-shadow: 0 5px 25px rgba(0,0,0,0.2); animation: zoomIn 0.3s; }
+        .modal-content p { font-size: 1.1em; margin-bottom: 20px; color: #333; }
+        .modal-content button { padding: 10px 25px; background: var(--rakhi-pink); color: white; border: none; border-radius: 20px; cursor: pointer; font-size: 1em; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes zoomIn { from { transform: scale(0.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    </style>
+</head>
+<body>
+
+    <audio id="rakhi-music" loop>
+        <source src="https://jealous-amaranth-yhxcp0rmje.edgeone.app/Happy%20Raksha%20Bandhan.mp4" type="audio/mpeg">
+    </audio>
+
+    <div id="tap-overlay" style="display: none;">
+        <p>💖 संगीत और शुभकामनाओं के लिए <br> स्क्रीन पर टैप करें 💖</p>
+    </div>
+    
+    <button id="musicToggleBtn"><i class="fas fa-volume-mute"></i></button>
+    
+    <div class="ad-container-top ad-placeholder-style">
+        <span>यहाँ विज्ञापन दिखेगा (Ad Slot 1)</span>
+        <script type="text/javascript">atOptions = { 'key' : '6e5746600ff204e046c3e626ecad0d10', 'format' : 'iframe', 'height' : 60, 'width' : 468, 'params' : {} };</script>
+        <script type="text/javascript" src="//www.highperformanceformat.com/6e5746600ff204e046c3e626ecad0d10/invoke.js"></script>
+    </div>
+    
+    <div class="main-content-container">
+        <h1 id="greeting" class="animated-text-gradient">रक्षा बंधन की शुभकामनाएँ!</h1>
+        <p class="shayari">साथ पले और साथ बढ़े हैं, खूब मिला बचपन में प्यार।<br>इसी प्यार को याद दिलाने, आया राखी का त्योहार।</p>
+        <div class="rakhi-image-container"><img src="https://i.ibb.co/p5HdNTX/446154fc6ef973eff77d9174674b555a.gif" alt="रक्षा बंधन GIF" class="rakhi-image" id="rakhiImage"></div>
+        <div class="input-container">
+            <p>नीचे अपना नाम लिखें और शुभकामनाएँ भेजें:</p>
+            <input type="text" id="nameInput" placeholder="अपना नाम यहाँ लिखें">
+            <br>
+            <button id="generateBtn">✨ शुभकामनाएँ बनाएँ ✨</button>
+        </div>
+        <div class="share-container" id="shareContainer" style="display: none;">
+            <p>दोस्तों और परिवार के साथ साझा करें:</p>
+            <div class="share-buttons">
+                <a id="whatsappShare" href="#" target="_blank" class="share-btn whatsapp"><i class="fab fa-whatsapp"></i> व्हाट्सएप</a>
+                <a id="facebookShare" href="#" target="_blank" class="share-btn facebook"><i class="fab fa-facebook"></i> फेसबुक</a>
+                <a id="twitterShare" href="#" target="_blank" class="share-btn twitter"><i class="fab fa-twitter"></i> ट्विटर</a>
+                <a id="telegramShare" href="#" target="_blank" class="share-btn telegram"><i class="fab fa-telegram"></i> टेलीग्राम</a>
+                <button id="instagramShare" class="share-btn instagram"><i class="fab fa-instagram"></i> इंस्टाग्राम</button>
+                <button id="copyLinkBtn" class="share-btn copy-link"><i class="fas fa-link"></i> कॉपी लिंक</button>
+            </div>
+        </div>
+    </div>
+
+    <div style="display: flex; flex-direction: column; gap: 15px; padding: 0 2.5% 15px 2.5%;">
+        <div class="ad-placeholder-style">
+            <span>यहाँ विज्ञापन दिखेगा (Ad Slot 2)</span>
+            <script type="text/javascript">atOptions = { 'key' : '6e5746600ff204e046c3e626ecad0d10', 'format' : 'iframe', 'height' : 60, 'width' : 468, 'params' : {} };</script>
+            <script type="text/javascript" src="//www.highperformanceformat.com/6e5746600ff204e046c3e626ecad0d10/invoke.js"></script>
+        </div>
+    </div>
+
+    <div id="custom-modal"><div class="modal-content"><p id="modal-message"></p><button id="modal-close-btn">ठीक है</button></div></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
+    <script>
+        const music = document.getElementById('rakhi-music');
+        const musicBtn = document.getElementById('musicToggleBtn');
+        const jsConfetti = new JSConfetti();
+        let musicInitiated = false;
+
+        // --- Music and Interaction ---
+        async function initiateExperience() {
+            if (musicInitiated) return;
+            musicInitiated = true;
+            
+            // Hide overlay
+            const overlay = document.getElementById('tap-overlay');
+            if(overlay) overlay.style.display = 'none';
+
+            // Play music
+            try {
+                await music.play();
+                musicBtn.innerHTML = '<i class="fas fa-volume-up"></i>';
+            } catch (err) {
+                console.warn("Music play failed:", err);
+            }
+            
+            // Show confetti
+            jsConfetti.addConfetti({ emojis: [' rakhi ', '💖', '✨', '🎁'], emojiSize: 80, confettiNumber: 40 });
+        }
+
+        musicBtn.addEventListener('click', () => {
+            if (music.paused) {
+                music.play().then(() => musicBtn.innerHTML = '<i class="fas fa-volume-up"></i>');
+            } else {
+                music.pause();
+                musicBtn.innerHTML = '<i class="fas fa-volume-mute"></i>';
+            }
+        });
+        
+        // --- Custom Modal ---
+        const modal = document.getElementById('custom-modal');
+        function showModal(message) {
+            document.getElementById('modal-message').textContent = message;
+            modal.style.display = 'flex';
+        }
+        document.getElementById('modal-close-btn').addEventListener('click', () => { modal.style.display = 'none'; });
+
+        // --- Core Logic ---
+        window.onload = function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const senderName = urlParams.get('name');
+            if (senderName) {
+                document.getElementById('greeting').innerHTML = `<span style="color: #2c3e50; font-size: 0.8em;">स्नेहपूर्ण शुभकामनाएँ भेजी हैं:</span><br><strong class="animated-text-gradient">${decodeURIComponent(senderName)}</strong>`;
+                document.title = `${decodeURIComponent(senderName)} ने भेजी हैं रक्षा बंधन की शुभकामनाएँ`;
+                document.querySelector('.input-container').style.display = 'none';
+                
+                // Show tap overlay to start music and confetti
+                const overlay = document.getElementById('tap-overlay');
+                overlay.style.display = 'flex';
+                overlay.addEventListener('click', initiateExperience, { once: true });
+
+            }
+        };
+
+        // --- Button Clicks ---
+        document.getElementById('generateBtn').addEventListener('click', function() {
+            const name = document.getElementById('nameInput').value.trim();
+            if (name === "") {
+                showModal("कृपया अपना नाम दर्ज करें!");
+                return;
+            }
+            if (!musicInitiated) initiateExperience();
+
+            const pageUrl = `${window.location.protocol}//${window.location.host}${window.location.pathname}?name=${encodeURIComponent(name)}`;
+            const message = `💖 *${name}* ने आपके लिए रक्षा बंधन के इस शुभ अवसर पर यह सुंदर संदेश भेजा है! 🎁\n\nइस खास शुभकामना को देखने और मधुर संगीत सुनने के लिए नीचे दिए गए लिंक पर क्लिक करें👇:\n${pageUrl}`;
+
+            document.getElementById('whatsappShare').href = `https://api.whatsapp.com/send?text=${encodeURIComponent(message)}`;
+            document.getElementById('facebookShare').href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(pageUrl)}`;
+            document.getElementById('twitterShare').href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(name + ' ने आपको रक्षा बंधन की शुभकामनाएँ भेजी हैं!')}&url=${encodeURIComponent(pageUrl)}`;
+            document.getElementById('telegramShare').href = `https://t.me/share/url?url=${encodeURIComponent(pageUrl)}&text=${encodeURIComponent(message)}`;
+
+            document.getElementById('shareContainer').style.display = 'block';
+            showModal("आपका शुभकामना संदेश तैयार है! अब नीचे दिए गए बटन से साझा करें।");
+        });
+
+        function copyLink(mode) {
+            const name = document.getElementById('nameInput').value.trim();
+            if (name === "") {
+                showModal("लिंक बनाने के लिए कृपया पहले अपना नाम दर्ज करें!");
+                return;
+            }
+            const pageUrl = `${window.location.protocol}//${window.location.host}${window.location.pathname}?name=${encodeURIComponent(name)}`;
+            navigator.clipboard.writeText(pageUrl).then(() => {
+                let message = 'लिंक सफलतापूर्वक कॉपी हो गया!';
+                if (mode === 'instagram') {
+                    message = 'लिंक कॉपी हो गया है! अब इंस्टाग्राम स्टोरी में "लिंक" स्टीकर का उपयोग करके इसे पेस्ट करें।';
+                }
+                showModal(message);
+            }).catch(err => {
+                showModal('त्रुटि: लिंक कॉपी करने में विफल रहा।');
+            });
+        }
+
+        document.getElementById('copyLinkBtn').addEventListener('click', () => copyLink('copy'));
+        document.getElementById('instagramShare').addEventListener('click', () => copyLink('instagram'));
+    </script>
+</body>
+</html>
